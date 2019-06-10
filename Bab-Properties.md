@@ -35,6 +35,6 @@
 * **VISIT FREN** - If an object steps on a VISIT FREN object, it is teleported to the next VISIT FREN object there is. If the VISIT FREN object is the last one, the object is sent to the first VISIT FREN object instead.
 
 
-* **COLRFUL**, **BLEU**, **REED**, **TRANZ**, **GAY**, **SANS**, **QT** - All purely visual, but canonically has its own effects, see: [Canon Effects In Bab Be U](https://www.google.com/search?q=sorry%2C+that+doesnt+exist+yet).
+* **COLRFUL**, **BLEU**, **REED**, **TRANZ**, **GAY**, **SANS**, **QT** - All purely visual, but canonically has its own effects, see: [Canon Property Effects In Bab Be U](https://www.google.com/search?q=sorry,+that+doesn't+exist+yet).
 
 wip

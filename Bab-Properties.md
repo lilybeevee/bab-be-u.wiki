@@ -27,7 +27,7 @@
 * **FLYE** - FLYE objects ignore any other object properties, unless an object has the same amount of FLYEs as the object.
 * **TALL** - Applies collision to FLYE objects, even if the TALL object does not have a FLYE property.
 * **TRY AGAIN** - If a U object collides with a TRY AGAIN object, you don't restart the level. That would never happen with an object, no! Instead, nothing happens. That's right, nothing!
-* **NO UNDO** - A NO UNDO object will ignore any Z/Q key presses and stand still.
+* **NO UNDO** - A NO UNDO object will ignore any Z/Q key presses and stand still during undos.
 * **MUNWALK** - Any MUNWALK objects upon trying to walk will walk the opposite way of where they would normally go.
 * **XWX** - If a U object collides with an XWX object, the window commits a fucky wucky, a wittle fucko boingo.
 * **MOAR** - A MOAR object will try to clone itself to the right, left, up and down each turn.

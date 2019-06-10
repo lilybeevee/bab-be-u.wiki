@@ -33,7 +33,8 @@
 * **MOAR** - A MOAR object will try to clone itself to the right, left, up and down each turn.
 * **NXT** - Used with LVL. If the LVL is NXT, then the level is changed to the next one (currently unimplemented).
 * **VISIT FREN** - If an object steps on a VISIT FREN object, it is teleported to the next VISIT FREN object there is. If the VISIT FREN object is the last one, the object is sent to the first VISIT FREN object instead.
-
+* **POOR TOLL** - Sort of similar to VISIT FREN, but the object also retains its direction, can only be walked into if the object is facing the same direction as the POOR TOLL object, and pushes the object forward after teleporting. If the object cannot be pushed forward, the teleportation doesnt happen. POOR TOLL objects can also act as a connector between text.
+* **STUBBN** - If a STUBBN object tries to move and fails, itll also try to move diagonally near the spot it tried to move to.
 
 * **COLRFUL**, **BLEU**, **REED**, **TRANZ**, **GAY**, **SANS**, **QT** - All purely visual, but canonically has its own effects, see: [Canon Property Effects In Bab Be U](https://www.google.com/search?q=sorry,+that+doesn't+exist+yet).
 

@@ -34,7 +34,8 @@
 * **NXT** - Used with LVL. If the LVL is NXT, then the level is changed to the next one (currently unimplemented).
 * **VISIT FREN** - If an object steps on a VISIT FREN object, it is teleported to the next VISIT FREN object there is. If the VISIT FREN object is the last one, the object is sent to the first VISIT FREN object instead.
 * **POOR TOLL** - Sort of similar to VISIT FREN, but the teleporting object also retains its direction, the POOR TOLL object wont teleport the object unless it walks into it, and pushes the object forward after teleporting. If the object cannot be pushed forward, the teleportation doesn't happen and the object fails to move into the POOR TOLL object.. POOR TOLL objects can also act as a connector between text (not yet implemented).
-* **STUBBN** - If a STUBBN object tries to move and fails, itll also try to move diagonally near the spot it tried to move to.
+* **STUBBN** - 1) STUBBN WALKers have their special behaviours (turning around when facing walls, not walking into walls/OoB when OUCH) turned off. 2) Depending on the number of STUBBN stacks, when failing an attempted move, they'll try again at additional angles, and take the first alternate angle they find, tiebreaking by selecting the shorter push length, then by selecting the clockwise angle: 1 stack lets diagonal moves try again at 45 degree angles. 2 stack lets all moves try again at 45 degree angles. 3 stacks, up to 90 degrees. 4 stacks, up to 135 degrees. 5 stacks, any direction.
+* **ZIP** - When embedded in a tile it couldn't enter or stacked with another of itself, ejects from the tile at end of turn. Prioritizes shorter distances and tiles behind its facing angle in that order.
 
 * **COLRFUL**, **BLEU**, **REED**, **TRANZ**, **GAY**, **SANS**, **QT** - All purely visual, but canonically has its own effects, see: [Canon Property Effects In Bab Be U](https://www.google.com/search?q=sorry,+that+doesn't+exist+yet).
 

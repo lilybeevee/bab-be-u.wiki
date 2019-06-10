@@ -22,8 +22,8 @@
 * **SHY...** - A SHY object cannot move any other objects by itself.
 * **SIDEKIK** - A SIDEKIK object will move the same way as any objects near it, if possible.
 * **ICY** - Same as GO, except any objects on ICY objects will be unable to move until they go off the object.
-* **GOOOOOOO** - Same as GO, but all the objects will move to the end of a GOOOOOO row instantly.
-* **ICYYYYY** - Same as ICY, but all the objects will move to the end of an ICYYYY row instantly.
+* **GOOOO** - Same as GO, but all the objects will move to the end of a GOOOOOO row instantly.
+* **ICYYYY** - Same as ICY, but all the objects will move to the end of an ICYYYY row instantly.
 * **FLYE** - FLYE objects ignore any other object properties, unless an object has the same amount of FLYEs as the object.
 * **TALL** - Applies collision to FLYE objects, even if the TALL object does not have a FLYE property.
 * **TRY AGAIN** - If a U object collides with a TRY AGAIN object, you don't restart the level. That would never happen with an object, no! Instead, nothing happens. That's right, nothing!

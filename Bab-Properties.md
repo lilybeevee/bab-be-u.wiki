@@ -21,13 +21,14 @@
 * **DIAGNAL**, **ORTHOGNAL** - A DIAGNAL object can only walk in diagonal directions (up-right, down-right, left-up, left-down). ORTHOGNAL objects can only walk in non-diagonal directions (UP, LEFT, RIGHT, DOWN).
 * **SHY...** - A SHY object cannot move any other objects by itself.
 * **SIDEKIK** - A SIDEKIK object will move the same way as any objects near it, if possible.
-* **ICY** - Same as GO, except any objects on ICY objects will be unable to move until they go off the object.
+* **ICY** - Same as GO, except any objects on ICY objects will slide in their own facing direction, and will be unable to move until they can't slide any furhter.
 * **GOOOO** - Same as GO, but all the objects will move to the end of a GOOOOOO row instantly.
 * **ICYYYY** - Same as ICY, but all the objects will move to the end of an ICYYYY row instantly.
 * **FLYE** - FLYE objects ignore any other object properties, unless an object has the same amount of FLYEs as the object.
 * **TALL** - Applies collision to FLYE objects, even if the TALL object does not have a FLYE property.
 * **TRY AGAIN** - If a U object collides with a TRY AGAIN object, you don't restart the level. That would never happen with an object, no! Instead, nothing happens. That's right, nothing!
 * **NO UNDO** - A NO UNDO object will ignore any Z/Q key presses and stand still during undos.
+* **UNDO:** An UNDO object will undo once at the end of each turn, effectively replaying all of its previous positions in the playthrough.
 * **DIAGSTEP**, **SIDESTEP**, **MUNWALK** - Any DIAGSTEP objects upon trying to walk will walk 45 deg counterclockwise instead. This is 90 deg for SIDESTEP objects and 180 deg for MUNWALK objects. 
 * **XWX** - If a U object collides with an XWX object, the window commits a fucky wucky, a wittle fucko boingo.
 * **MOAR** - A MOAR object will try to clone itself to the right, left, up and down each turn. Additional MOAR stacks increase the growth - 1 is one 4-way growth, 2 is one 8-way growth, 3 is two 4-way growth, 4 is two 8-way growth, etc.

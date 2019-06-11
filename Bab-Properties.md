@@ -27,7 +27,7 @@
 * **FLYE** - FLYE objects ignore any other object properties, unless an object has the same amount of FLYEs as the object.
 * **TALL** - Applies collision to FLYE objects, even if the TALL object does not have a FLYE property.
 * **TRY AGAIN** - If a U object collides with a TRY AGAIN object, you don't restart the level. That would never happen with an object, no! Instead, nothing happens. That's right, nothing!
-* **NO UNDO** - A NO UNDO object will ignore any Z/Q key presses and stand still during undos.
+* **NO UNDO** - A NO UNDO object will ignore any Z/Q key presses and stand still during undos and TRY AGAINs.
 * **UNDO:** An UNDO object will undo once at the end of each turn, effectively replaying all of its previous positions in the playthrough.
 * **DIAGSTEP**, **SIDESTEP**, **MUNWALK** - Any DIAGSTEP objects upon trying to walk will walk 45 deg counterclockwise instead. This is 90 deg for SIDESTEP objects and 180 deg for MUNWALK objects. 
 * **XWX** - If a U object collides with an XWX object, the window commits a fucky wucky, a wittle fucko boingo.

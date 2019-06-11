@@ -41,6 +41,7 @@
 * **TURN CORNR** - A TURN CORNR object, at end of turn, will turn to face the first of the following directions that it could take a step forward in: forward, right, left, backward. Typically used in conjunction with WALK, this makes it bounce off walls at right angles and turn corners.
 * **GO ARND, MIRR ARND, CILINDR, MOBYUS** - Objects with their properties treat the appropriate edges of the map as though they were linked. GO ARND objects treat the map like it is a torus. MIRR ARND objects treat the map like it is a projective plane. CILINDR objects treat the map like the two indicated edges on the property join like a cylinder. MOBYUS objects treat the map like the two indicates edges on the property join like a mobius strip.
 * **SPLIT** - SPLIT objects, at end of turn, take any other objects on their tile, destroy them and spawn two copies on the two adjacent tiles, if there is room for them to be placed there, facing the directions they were moved in.
+* **🔁 (SPIN)**" - SPIN objects, at end of turn, rotate clockwise the number of times indicated on the top of the property.
 
 * **COLRFUL**, **BLEU**, **REED**, **TRANZ**, **GAY**, **SANS**, **QT** - All purely visual, but canonically has its own effects, see: [Canon Property Effects In Bab Be U](https://www.google.com/search?q=sorry,+that+doesn't+exist+yet).
 

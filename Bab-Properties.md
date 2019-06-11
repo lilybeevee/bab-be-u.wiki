@@ -13,7 +13,7 @@
 * **FOR DOR**, **NED KEE** - If a FOR DOR object collides with a NED KEE object, both dissappear. If the NED KEE object is also a NO GO object, the FOR DOR object is able to go through it.
 * **FRIDGD, HOTTE** - If a FRIDGD object collides with a HOTTE object, it gets destroyed.
 * **OUCH** - An OUCH object gets destroyed if it collides with any other object.
-* **SLEP** - A SLEP object cannot move.
+* **SLEP** - A SLEP object cannot move by itself.
 * **PROTECC** - A PROTECC object cannot be destroyed by any means.
 * **GO :arrow_right:** - Changes the object's direction to whatever direction the word itself is facing.
 * **HAET SKYE** - The object will always go down as far as it can, unless there's something stopping it, such as a NOGO object.

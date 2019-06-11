@@ -50,7 +50,7 @@
 * **NO UNDO** - A NO UNDO object will ignore any Z/Q key presses and stand still during undos and TRY AGAINs.
 * **UNDO:** An UNDO object will undo once at the end of each turn, effectively replaying all of its previous positions in the playthrough.
 
-# Unimplemented
+# Meta
 
 * **NXT** - Used with LVL. If the LVL is NXT, then the level is changed to the next one (currently unimplemented).
 

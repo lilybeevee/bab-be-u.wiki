@@ -1,1 +1,1 @@
-[bab be u ost](https://soundcloud.com/cyntoea/sets/bab-be-u-ost)
+<a href="https://soundcloud.com/cyntoea/sets/bab-be-u-ost" target="_blank">bab be u ost</a>

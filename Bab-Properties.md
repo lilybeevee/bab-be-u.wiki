@@ -27,7 +27,7 @@
 # Advanced
 
 * **GO MY WAY** - Objects cannot walk into a GO MY WAY object, unless they're facing the same direction as the GO MY WAY object (within 45 degrees).
-* **DIAGNAL**, **ORTHOGNAL** - A DIAGNAL object can only walk in diagonal directions (up-right, down-right, left-up, left-down). ORTHOGNAL objects can only walk in non-diagonal directions (UP, LEFT, RIGHT, DOWN).
+* **DIAG**, **ORTHO** - A DIAG object can only walk in diagonal directions (up-right, down-right, left-up, left-down). ORTHO objects can only walk in non-diagonal directions (UP, LEFT, RIGHT, DOWN).
 * **SIDEKIK** - A SIDEKIK object will move the same way as any objects moving perpendicular to it, if possible. If it is also COME PLS, it checks the four diagonal directions in addition to the two perpendicular directions.
 * **SHY...** - A SHY object cannot move any other objects (GO AWAY, COME PLS or SIDEKIK) by itself.
 * **ICY** - Same as GO, except any objects on ICY objects will slide in their own facing direction, and will be unable to move until they can't slide any furhter.
@@ -41,10 +41,12 @@
 * **TURN CORNR** - A TURN CORNR object, at end of turn, will turn to face the first of the following directions that it could take a step forward in: forward, right, left, backward. Typically used in conjunction with WALK, this makes it bounce off walls at right angles and turn corners.
 * **SPLIT** - SPLIT objects, at end of turn, take any other objects on their tile, destroy them and spawn two copies on the two adjacent tiles, if there is room for them to be placed there, facing the directions they were moved in.
 * **🔁 (SPIN)**" - SPIN objects, at end of turn, rotate clockwise the number of times indicated on the top of the property.
+* **NO TURN** - NO TURN objects can't have their facing direction change (except by being re-oriented by no-euclidean level geometry, i.e. POOR TOLL).
+* **BRITE, LIT, OPAQUE** - A BRITE object emits light in all directions. LIT will be true for objects on the same FLYE level if nothing OPAQUE is in the way.
 
 # Space-Time Altering
 
-* **GO ARND, MIRR ARND, CILINDR, MOBYUS** - Objects with their properties treat the appropriate edges of the map as though they were linked. GO ARND objects treat the map like it is a torus. MIRR ARND objects treat the map like it is a projective plane. CILINDR objects treat the map like the two indicated edges on the property join like a cylinder. MOBYUS objects treat the map like the two indicates edges on the property join like a mobius strip.
+* **GO ARND, MIRR ARND** - Objects with these properties treat the edges of the map as though they were linked. GO ARND objects treat the map like it is a torus. MIRR ARND objects treat the map like it is a projective plane. LVL BE (x) makes this true for all units.
 * **POOR TOLL** - Sort of similar to VISIT FREN, but the teleporting object also retains its direction, the POOR TOLL object wont teleport the object unless it walks into it, and pushes the object forward after teleporting. If the object cannot be pushed forward, the teleportation doesn't happen and the object fails to move into the POOR TOLL object.. POOR TOLL objects can also act as a connector between text.
 * **TRY AGAIN** - If a U object collides with a TRY AGAIN object, you don't restart the level. That would never happen with an object, no! Instead, nothing happens. That's right, nothing!
 * **NO UNDO** - A NO UNDO object will ignore any Z/Q key presses and stand still during undos and TRY AGAINs.

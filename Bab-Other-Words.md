@@ -3,6 +3,8 @@
 * **WAIT...** - True if the player waited (e.g. pressed spacebar) this turn.
 * **FRENLESS** - True if there are no other objects on that tile.
 * **? (MAYBE)** - True or false with an independent random chance for each unit, condition and turn. The number on the top is the chance, in %, of being true (in order: 50%, 25%, 10%, 5%, 2%, 1%, 0.1%, 0.01%). Rules that share the same ? condition share the same RNG, so you can use a n't to get two linked rules, only one of which will be true for each unit affected by them.
+* **AN** - True for one arbitrarily chosen unit per turn.
+* **LIT** - A BRITE object emits light in all directions. LIT will be true for objects on the same FLYE level if nothing OPAQUE is in the way.
 
 # Infix Conditions
 

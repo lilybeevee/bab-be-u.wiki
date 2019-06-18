@@ -23,6 +23,7 @@
 * **TALL** - Applies collision to FLYE objects, even if the TALL object does not have a FLYE property.
 * **MOAR** - A MOAR object will try to clone itself to the right, left, up and down each turn. Additional MOAR stacks increase the growth - 1 is one 4-way growth, 2 is one 8-way growth, 3 is two 4-way growth, 4 is two 8-way growth, etc.
 * **VISIT FREN** - If an object steps on a VISIT FREN object, it is teleported to the next VISIT FREN object in reading order (left to right, starting on the left side of the next row, looping back to the top). Additional VISIT FREN stacks change the direction - 1 goes one forward, 2 goes one backward, 3 goes two forward, 4 goes two backward, etc.
+* **WURD** - A WURD unit forms rules as though it was its respective text.
 
 # Advanced
 

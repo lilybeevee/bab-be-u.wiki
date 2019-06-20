@@ -48,7 +48,7 @@
 # Space-Time Altering
 
 * **GO ARND, MIRR ARND** - Objects with these properties treat the edges of the map as though they were linked. GO ARND objects treat the map like it is a torus. MIRR ARND objects treat the map like it is a projective plane. LVL BE (x) makes this true for all units.
-* **POOR TOLL** - Sort of similar to VISIT FREN, but the teleporting object also retains its direction, the POOR TOLL object wont teleport the object unless it walks into it, and pushes the object forward after teleporting. If the object cannot be pushed forward, the teleportation doesn't happen and the object fails to move into the POOR TOLL object.. POOR TOLL objects can also act as a connector between text.
+* **POOR TOLL** - If a unit would enter a POOR TOLL unit, it instead leaves the next POOR TOLL unit of the same name in reading order (left to right, line by line, wrapping around) out the corresponding same side. Respects FLYE!
 * **TRY AGAIN** - If a U object collides with a TRY AGAIN object, you don't restart the level. That would never happen with an object, no! Instead, nothing happens. That's right, nothing!
 * **NO UNDO** - A NO UNDO object will ignore any Z/Q key presses and stand still during undos and TRY AGAINs.
 * **UNDO:** An UNDO object will undo once at the end of each turn, effectively replaying all of its previous positions in the playthrough.

@@ -53,7 +53,7 @@ If you want to learn about the different words and objects, check out the rest o
 
 # Sharing your level(s)
 
-To find where your levels are stored, pres <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd>. Doing that will bring up the file explorer open to where your level is located. As you may see, levels are stored as `.bab` files, making it extremely easy to share with others.
+To find where your levels are stored, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd>. Doing that will bring up the file explorer open to where your level is located. As you may see, levels are stored as `.bab` files, making it extremely easy to share with others.
 
 ![](https://pipe.miroware.io/5ccf4fa3dc704446d05716d2/bab%20file.png)
 

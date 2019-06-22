@@ -39,7 +39,7 @@ Edits the level's metadata. Here's what each component means:
 * **Author** - Who made the level.
 * **Palette** - What set of colours the level uses.
 * **Music** - What song plays in the background of the level.
-* **Width and Height** ** How wide and tall the level is.
+* **Width and Height** - How wide and tall the level is.
 * **Extra** - I'm...not to sure what extra does...
 ### P Flag
 Switches the game into play mode (but does not save the level). You can also go into play mode by pressing <kbd>F1</kbd> and <kbd>F2</kbd> to go back into editor mode (or click the cog).

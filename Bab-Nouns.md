@@ -10,13 +10,15 @@
 
 ## Dev Nouns (aka credits)
 * **LILA** (lilybeevee) - Bab Dictator, Lead Programmer, Sound Designer, Composer, Level Designer & Artist (RIP)
-* **O** (thefoxbot) - Programmer, Composer, Level Designer & Artist
-* **PATA** (patashu) - Programmer, Level Designer & Artist
+* **O** (thefoxbot) - Programmer, Sound Designer, Composer, Level Designer & Artist
+* **PATA** (patashu) - Programmer, Composer, Level Designer & Artist
 * **LARRY** (vitellaryjr) - Programmer, Level Designer & Artist
 * **ZSOOB** (szoob) - Level Designer & Artist
 * (not in game) **Julien Ollson/JumboDS64** - Programmer, Composer, Level Designer & Artist
-* **JILL** (jillstingray) - Programmer, Level Designer & Artist
+* **JILL** (jillstingray) - Programmer, Composer, Level Designer & Artist
 * (not in game) **adrthegamedev** - Artist
+* (not in game) **ItzHyper** - Composer
+* (not in game) **harrycode** - Programmer & Composer
 * **other people may not be listed here, but have still given large support to the project!**
 
 wip

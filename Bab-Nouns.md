@@ -9,13 +9,13 @@
 * **LVL** - Represents the level the player is currently in. Currently unimplemented.
 
 ## Dev Nouns (aka credits)
-* **LILA** (lilybeevee) - Bab Dictator, Lead Programmer, Sound Designer, Composer, Level Designer & Artist
+* **LILA** (lilybeevee) - Bab Dictator, Lead Programmer, Sound Designer, Composer, Level Designer & Artist (RIP)
 * **O**, **FAX** (thefoxbot) - Programmer, Composer, Level Designer & Artist
 * **PATA** (patashu) - Programmer, Level Designer & Artist
 * **LARRY** (vitellaryjr) - Programmer, Level Designer & Artist
 * **ZSOOB** (szoob) - Level Designer & Artist
 * (not in game) **Julien Ollson/JumboDS64** - Programmer, Composer, Level Designer & Artist
-* (not in game) **cynaba** - Programmer, Level Designer & Artist
+* **JILL** (jillstingray) - Programmer, Level Designer & Artist
 * (not in game) **adrthegamedev** - Artist
 * **other people may not be listed here, but have still given large support to the project!**
 

@@ -60,7 +60,7 @@
 
 # Colours
 
-* **REED**, **ORANG**, **GRÜN**, **CYEANN**, **BLEU**, **PURP**, **WHIT**, **BLACC** - COLOR objects will stay their color until it gets recolored. They are also [Prefix Conditions](https://www.youtube.com/watch?v=K5Ejwxlj0AQ)
+* **REED**, **ORANG**, **GRÜN**, **CYEANN**, **BLEU**, **PURP**, **WHIT**, **BLACC** - COLOR objects will stay their color until it gets recolored. They are also [*Prefix Conditions*](https://github.com/lilybeevee/bab-be-u/wiki/Bab-Other-Words#prefix-conditions)
 
 # Visual Only
 

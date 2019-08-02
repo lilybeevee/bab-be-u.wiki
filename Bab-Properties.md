@@ -52,13 +52,19 @@
 * **TRY AGAIN** - If a U object collides with a TRY AGAIN object, you don't restart the level. That would never happen with an object, no! Instead, nothing happens. That's right, nothing!
 * **NO UNDO** - A NO UNDO object will ignore any Z/Q key presses and stand still during undos and TRY AGAINs.
 * **UNDO:** An UNDO object will undo once at the end of each turn, effectively replaying all of its previous positions in the playthrough.
+* **ZA WARUDO** - A ZA WARUDO object can stop time and move without anything else moving. Faster than rule parsing itself! After forming the rule, press E (hourglass on mobile) to toggle.
 
 # Meta
 
 * **NXT** - Used with LVL. If the LVL is NXT, then the level is changed to the next one (currently unimplemented).
 
+# Colours
+
+* **REED**, **ORANG**, **GRÜN**, **CYEANN**, **BLEU**, **PURP**, **WHIT**, **BLACC** - COLOR objects will stay their color until it gets recolored. They are also [Prefix Conditions](https://www.youtube.com/watch?v=K5Ejwxlj0AQ)
+
 # Visual Only
 
-* **COLRFUL**, **BLEU**, **REED**, **TRANZ**, **GAY**, **SANS**, **QT** - All purely visual, but canonically has its own effects, see: [Canon Property Effects In Bab Be U](https://www.google.com/search?q=sorry,+that+doesn't+exist+yet).
+* **COLRFUL**, **TRANZ**, **GAY**, **SANS**, **QT** - All purely visual, but canonically has its own effects, see: [Canon Property Effects In Bab Be U](https://www.google.com/search?q=sorry,+that+doesn't+exist+yet).
+
 
 wip

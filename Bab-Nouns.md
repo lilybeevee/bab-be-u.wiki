@@ -5,8 +5,8 @@
 
 ## Meta Nouns
 * **MOUS** - Represents the player's mouse. On mobile ports, the mouse can be moved by tapping anywhere on the screen. Can be removed by doing MOUS BE [NOUN] and added by doing [NOUN] BE MOUS or MOUS BE MOAR.
+* **LVL** - Represents the level the player is currently in.
 * **WINDO** - Represents the window the game is contained in. Currently unimplemented.
-* **LVL** - Represents the level the player is currently in. Currently unimplemented.
 
 ## Dev Nouns (aka credits)
 * **LILA** (lilybeevee) - Bab Dictator, Lead Programmer, Sound Designer, Composer, Level Designer & Artist (RIP)

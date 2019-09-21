@@ -9,7 +9,7 @@
 * **WINDO** - Represents the window the game is contained in. Currently unimplemented.
 
 ## Dev Nouns (aka credits)
-* **LILA** (lilybeevee) - Bab Dictator, Lead Programmer, Sound Designer, Composer, Level Designer & Artist (RIP)
+* **LILA** (lilybeevee) - Bab Dictator, Lead Programmer, Sound Designer, Composer, Level Designer & Artist
 * **O** (thefoxbot) - Programmer, Sound Designer, Composer, Level Designer & Artist
 * **PATA** (patashu) - Programmer, Composer, Level Designer & Artist
 * **LARRY** (vitellaryjr) - Programmer, Level Designer & Artist

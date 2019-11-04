@@ -10,7 +10,7 @@
 
 ## Dev Nouns (aka credits)
 * **LILA** (lilybeevee) - Bab Dictator, Lead Programmer, Sound Designer, Composer, Level Designer & Artist
-* **O** (thefoxbot) - Programmer, Sound Designer, Composer, Level Designer & Artist
+* **O** (Oatmealine) - Programmer, Sound Designer, Composer, Level Designer & Artist
 * **PATA** (patashu) - Programmer, Composer, Level Designer & Artist
 * **LARRY** (vitellaryjr) - Programmer, Level Designer & Artist
 * **ZSOOB** (szoob) - Level Designer & Artist

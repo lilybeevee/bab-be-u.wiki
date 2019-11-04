@@ -1,11 +1,7 @@
 > Disclaimer: This page will not be going over how to install the most bleeding edge version of the game.
 
 # Introduction
-Hello there! If you are reading this then congratulations! You have officially taken interest in one of the most coolest features of bab be u: LEVEL MAKING!
-
-Now, when it comes to level making, people usually believe that it's an extremely tedious process that requires you to get used to obscure keybinds and whatnot. Thankfully, for bab be u, this is not the case! In fact, the bab be u editor is easier to use than the hidden Baba Is You level editor*. In saying that, anyone can pick up the editor for the first time and make a pretty neat level in under 10 minutes.
-
-> *Just to clear up something, bab be u is NOT a level editor for Baba Is You.
+Hello there! If you are reading this then congratulations! You have officially taken interest in one of the most coolest features of bab be u: LEVEL MAKING! With this tutorial, you should be able to pick up bab be u's editor quickly, so that you can get right to making whatever your bab heart desires.
 
 # How to get to the editor
 1. Open the game and select "editor".
@@ -45,6 +41,8 @@ Edits the level's metadata. Here's what each component means:
 Switches the game into play mode (but does not save the level). You can also go into play mode by pressing <kbd>F1</kbd> and <kbd>F2</kbd> to go back into editor mode (or click the cog).
 ### Camera
 Allows you to click and drag to take screenshots.
+### Paint bucket
+Lets you set the color for the object in the brush. Shift+clicking on the bucket gives you choices from the entire palette.
 
 # Placing and removing objects and texts
 To place objects, you need to press <kbd>Tab</kbd> to bring up the object sheet. There, you can left click on the object you wish to place. After selecting an object, press <kbd>Tab</kbd> again to close the object sheet. You then simply click where you want the object to go or click and drag to place multiple. To remove objects, you need to right click a vacant tile then left click the object you want to remove. Right clicking works like a colour picker but for objects.
@@ -59,5 +57,28 @@ To find where your levels are stored, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kb
 
 All you really need to do now is copy and paste the file to wherever you can share your level!
 
+# Shortcuts
+
+bab be u's editor has a lot of shortcuts to streamline the creation process. Here is a comprehensive list of them:
+**Editor**
+* <kbd>Ctrl</kbd>+<kbd>S</kbd> - Saves the level.
+* <kbd>Ctrl</kbd>+<kbd>O</kbd> - Opens up the level settings.
+* <kbd>Ctrl</kbd>+<kbd>L</kbd> - Brings up the level selection menu (make sure you save beforehand, as you can't return to editor from this)
+* Arrow keys - Rotates the direction of the object in the brush, and all placed objects under it.
+* Right Click - Copies the object under the brush. If there are multiple objects, then right clicking multiple times will cycle through them.
+* <kbd>Shift</kbd>+Left Click - Allows you to stack different objects on each other.
+* <kbd>Ctrl</kbd>+Left Click - Allows you to stack multiple of the same object.
+* <kbd>Shift</kbd>+Right Click - Lets you edit an object's special data. For most objects, this lets you set what level is in the object, but for lines, it lets you change when the line is unlocked.
+* <kbd>Shift</kbd>+WASD - Translates the level in the direction you press.
+* <kbd>Ctrl</kbd>+<kbd>T</kbd> - Opens up an anagram finder: this shows all possible things you can spell with the letters you've placed in the level.
+
+**Selection tab**
+* Typing: allows you to search for objects, darkening objects that don't match.
+* While searching...
+  * <kbd>Enter</kbd>: If your search has an exact match (eg. if you've typed "bab" or "nogo") then pressing enter will select that object and return to editor.
+  * <kbd>Shift</kbd>+<kbd>Enter</kbd>: If your search has an exact match for an object, then shift+enter will select that object's text. Enter and shift+enter do the same thing if you're searching for text (eg. "nogo").
+  * <kbd>Ctrl</kbd>+<kbd>Enter</kbd>: If your search is less than 7 characters long, then pressing ctrl+enter will create a custom letter using what you've typed.
+* <kbd>Ctrl</kbd>+Number - Switches to the tab that is that amount of spaces from the left.
+* Other shortcuts are listed in-game.
 
 Aaaaand that's about it! Have fun!
